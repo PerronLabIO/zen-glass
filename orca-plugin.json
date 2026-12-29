@@ -1,0 +1,37 @@
+{
+  "manifestVersion": 2,
+  "id": "zen-glass",
+  "name": "Zen Glass",
+  "version": "1.0.1",
+  "description": "Light and dark themes with a neutral sidebar, translucent selections and fine dividers. Native macOS sidebar blur requires a separate build.",
+  "license": "LicenseRef-Zen-Glass",
+  "repository": "https://github.com/PerronLabIO/zen-glass",
+  "engines": { "orca": ">=1.4.246" },
+  "execution": "data",
+  "capabilities": [],
+  "icon": "images/icon.png",
+  "cover": {
+    "path": "images/cover.png",
+    "alt": "Zen Glass Light and Dark project sidebars side by side."
+  },
+  "screenshots": [
+    {
+      "path": "images/light.png",
+      "alt": "A pale gray projects sidebar next to a white Markdown editor.",
+      "caption": "Zen Glass Light",
+      "theme": "light"
+    },
+    {
+      "path": "images/dark.png",
+      "alt": "A charcoal projects sidebar next to a graphite Markdown editor.",
+      "caption": "Zen Glass Dark",
+      "theme": "dark"
+    }
+  ],
+  "contributes": {
+    "themes": [
+      { "id": "zen-glass-dark", "title": "Zen Glass Dark", "path": "themes/dark.json" },
+      { "id": "zen-glass-light", "title": "Zen Glass Light", "path": "themes/light.json" }
+    ]
+  }
+}
