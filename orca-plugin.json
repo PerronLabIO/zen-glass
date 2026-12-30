@@ -2,8 +2,8 @@
   "manifestVersion": 2,
   "id": "zen-glass",
   "name": "Zen Glass",
-  "version": "1.0.1",
-  "description": "Light and dark themes with a neutral sidebar, translucent selections and fine dividers. Native macOS sidebar blur requires a separate build.",
+  "version": "1.0.2",
+  "description": "Two color themes with translucent selections. Standard Orca has an opaque sidebar. Blur previews show the separate Orca Zen build for macOS.",
   "license": "LicenseRef-Zen-Glass",
   "repository": "https://github.com/PerronLabIO/zen-glass",
   "engines": { "orca": ">=1.4.246" },
@@ -11,20 +11,32 @@
   "capabilities": [],
   "icon": "images/icon.png",
   "cover": {
-    "path": "images/cover.png",
-    "alt": "Zen Glass Light and Dark project sidebars side by side."
+    "path": "images/cover.webp",
+    "alt": "Zen Glass Light and Dark over an autumn mountain wallpaper. Sidebar blur is simulated and requires the separate Orca Zen build for macOS."
   },
   "screenshots": [
     {
+      "path": "images/light-blur.webp",
+      "alt": "Zen Glass Light in standard Orca on the left and a preview of the blurred sidebar in Orca Zen for macOS on the right.",
+      "caption": "Light theme in standard Orca and Orca Zen for macOS. Sidebar blur is simulated for this preview.",
+      "theme": "light"
+    },
+    {
+      "path": "images/dark-blur.webp",
+      "alt": "Zen Glass Dark in standard Orca on the left and a preview of the blurred sidebar in Orca Zen for macOS on the right.",
+      "caption": "Dark theme in standard Orca and Orca Zen for macOS. Sidebar blur is simulated for this preview.",
+      "theme": "dark"
+    },
+    {
       "path": "images/light.png",
       "alt": "A pale gray projects sidebar next to a white Markdown editor.",
-      "caption": "Zen Glass Light",
+      "caption": "Zen Glass Light in standard Orca",
       "theme": "light"
     },
     {
       "path": "images/dark.png",
       "alt": "A charcoal projects sidebar next to a graphite Markdown editor.",
-      "caption": "Zen Glass Dark",
+      "caption": "Zen Glass Dark in standard Orca",
       "theme": "dark"
     }
   ],
